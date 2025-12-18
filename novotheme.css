@@ -1,0 +1,26 @@
+/* paleta boja */
+:root{
+--bojaheropozadine:#f4d0d6;
+  --bojanaslova:#692933;
+  --bojateksta:#6f1c29;
+  --bojadrugihpozadina:#DCDCDC;
+  --bojatabele:#f4d0d6;
+  --bojazacrvenelinije:#CD5C5C;
+  --bojazaplavelinije:#008B8B;
+  --bojazazelenelinije:#556B2F;
+ --bojasjene:#F5FFFA;
+ --bojazakomentare:#ADD8E6;
+ --bojasjenegapovaitd:#B0C4DE;
+ --bojazanovosti:#D3D3D3;
+ 
+ --tbojaheropozadine:#3f3b3b;
+  --tbojanaslova:#e7b3b3;
+  --tbojaheroslova:#e7b3b3;
+  --tbojazacontent:#575151;
+  --tamnatema:#DEBDBD;
+  --tamnatemadodatno:#C7A9A9;
+  --tbojadrugihpozadina:#d4a5a5;
+  
+ 
+ 
+}

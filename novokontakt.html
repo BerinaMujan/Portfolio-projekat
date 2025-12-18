@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>KONTAKT</title>
+ <link rel="icon" href="favic.png" type="image/x-icon">
+ <link rel="stylesheet" href="novostyles.css">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body class="zahome">
+
+ <nav class="navigacija">
+  
+	<ul>
+	<li><a href="novohome.html"><img src="favic.png" alt="menu" id="menuslika"></a></li>
+	<li><a href="blog.html">BLOG</a></li>
+	<li><a href="novovjestine.html">USAVRŠAVANJA</a></li>
+	<li><a href="novoportfolioprojekata.html">PROJEKTI</a></li>
+	<li><a href="novoomeni.html">O MENI</a></li>
+	<li><a href="tamnakontakt.html"><img src="mjesec.png" alt="menu" id="menuslika"></a></li>
+	</ul>
+	</nav>
+ 
+ <form method="post" action="process.php" class="formazakontakt">
+  <fieldset id="tekstforme">
+    <legend>Ostavite svoje podatke</legend>
+
+    <p>
+      <label>Ime</label>
+      <input type="text" name="ime" />
+    </p>
+
+    <p>
+      <label>Prezime</label>
+      <input type="text" name="prezime" />
+    </p>
+
+    <p>
+      <label>Email adresa</label>
+      <input type="email" name="email" />
+    </p>
+
+    <p>
+      <label>Naziv firme/organizacije</label>
+      <input type="text" name="firma" />
+    </p>
+
+    <p>
+      <label>Odaberite razlog kontaktiranja</label>
+      <select name="zasto">
+        <option value="">-- Odaberite opciju --</option>
+        <option>Zapošljavanje / ponuda posla</option>
+        <option>Saradnja na projektu</option>
+        <option>Izrada web stranica</option>
+        <option>Ostalo</option>
+      </select>
+    </p>
+	
+	 <p>
+      <label>Ovdje unesite svoju poruku</label>
+      <input type="text" name="firma" />
+    </p>
+	
+	<p>
+      <label>Kako ste saznali za mene?</label></br>
+      <input type="checkbox" name="kako" value="portfolio">Portfolio</br>
+       <input type="checkbox" name="kako" value="preporuka">Preporuka</br>
+         <input type="checkbox" name="kako" value="drustvenemreze">Društvene mreže</br>
+          <input type="checkbox" name="kako" value="drugo">Drugo</br>
+      
+    </p>
+	
+	<input type="submit" value="Pošalji">
+
+
+  </fieldset>
+</form>
+
+
+
+<main>
+<nav>
+ 
+</nav>
+
+</body>
+</html>
